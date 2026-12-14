@@ -1,10 +1,10 @@
-# Ooh La Frite
+# La Frite
 
 <p align="center">
-  <img src="./logo.png" width="320" alt="Ooh La Frite logo">
+  <img src="./logo.png" width="320" alt="La Frite logo">
 </p>
 
-A logo designed for Ooh La Frite, a food brand.
+A logo designed for a food brand.
 
 The design focuses on a simple, recognizable identity with a modern look.
 
